@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 224" role="img" aria-label="Build. Test. Improve. Mohamed Raiess."><title>Build. Test. Improve. Mohamed Raiess.</title><style>
+text{font-family:ui-monospace,'DejaVu Sans Mono',Consolas,monospace}
+.cell{animation:appear .45s both}.trail{animation:pulse 5s ease-in-out infinite}
+.bar{animation:grow .8s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:left center}
+.signal{animation:signal 3.8s ease-in-out infinite}.draw{stroke-dasharray:300;animation:draw 3.6s ease-in-out infinite}
+@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:.95}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes signal{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes draw{0%{stroke-dashoffset:300}55%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="1520" height="224" rx="0" fill="#070c0b" /><rect x="55" y="22" width="1410" height="180" rx="17" fill="#101b18" stroke="#29483a" /><path d="M90 148 V75 L137 119 L184 75 V148" fill="none" stroke="#88f7b3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="draw"/><path d="M90 148 V75 L137 119 L184 75 V148" fill="none" stroke="#f0f7ed" stroke-width="2" opacity=".5"/><text x="235" y="93" fill="#f0f7ed" font-size="34" font-weight="700" text-anchor="start" class="">BUILD. TEST. IMPROVE.</text><text x="235" y="134" fill="#9dad9d" font-size="22" font-weight="500" text-anchor="start" class="">Always learning. Always shipping.</text><rect x="1090" y="60" width="340" height="90" rx="12" fill="#070c0b" stroke="#29483a" /><text x="1260" y="97" fill="#88f7b3" font-size="23" font-weight="700" text-anchor="middle" class="">mraiess.cv</text><text x="1260" y="127" fill="#9dad9d" font-size="15" font-weight="500" text-anchor="middle" class="">PORTFOLIO / CONNECT</text><circle cx="1420" cy="36" r="5" fill="#88f7b3" class="signal"/></svg>
