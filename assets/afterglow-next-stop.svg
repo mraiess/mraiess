@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 155" role="img" aria-label="Next stop: building meaningful things. Open to a full-stack internship in April 2027.">
+<title>Next stop · April 2027</title><defs><linearGradient id="ns-bg" x2="1" y2="1"><stop stop-color="#140e2d"/><stop offset="1" stop-color="#251235"/></linearGradient><linearGradient id="ns-road"><stop stop-color="#ff66b1" stop-opacity="0"/><stop offset=".65" stop-color="#ff66b1"/><stop offset="1" stop-color="#80eefb" stop-opacity=".25"/></linearGradient></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif}.ns-light{animation:ns-pulse 3.6s ease-in-out infinite}@keyframes ns-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="155" rx="20" fill="url(#ns-bg)"/><rect x="1" y="1" width="1198" height="153" rx="19" fill="none" stroke="#392654"/>
+<path d="M875 155L1050 76 1165 155M945 155L1050 76 1105 155M820 155L1050 76 1200 155" stroke="url(#ns-road)" stroke-width="1.6" fill="none" opacity=".6"/>
+<circle cx="1050" cy="76" r="8" fill="#ffce77" class="ns-light"/><circle cx="1050" cy="76" r="3" fill="#fff4bf"/>
+<text x="49" y="37" fill="#ff83cb" font-family="monospace" font-size="16" letter-spacing="3">03 / NEXT STOP</text><text x="49" y="81" fill="#fff0ff" font-size="31" font-weight="700">Open to a full-stack internship.</text><text x="49" y="117" fill="#80eefb" font-size="19">April 2027 · Tétouan · mraiess.cv</text>
+<text x="1150" y="36" font-size="16" font-weight="700" fill="#ffce77" text-anchor="end">MRAIESS</text></svg>

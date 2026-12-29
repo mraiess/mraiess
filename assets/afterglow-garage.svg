@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="The garage: frontend, backend and development tools">
+<title>The garage · Tech stack</title>
+<defs><linearGradient id="g-bg" x2="1" y2="1"><stop stop-color="#140e2d"/><stop offset="1" stop-color="#241037"/></linearGradient><linearGradient id="g-glow"><stop stop-color="#80eefb"/><stop offset=".5" stop-color="#a470ee"/><stop offset="1" stop-color="#ff66b1"/></linearGradient></defs>
+<style>
+text{font-family:DejaVu Sans,Arial,sans-serif}.g-kicker{font-family:monospace;letter-spacing:3px}.g-em{animation:g-em 4s ease-in-out infinite}@keyframes g-em{0%,100%{opacity:.55}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="220" rx="20" fill="url(#g-bg)"/><rect x="1" y="1" width="1198" height="218" rx="19" fill="none" stroke="#392654"/>
+<text x="49" y="38" font-size="16" fill="#ff83cb" class="g-kicker">02 / THE GARAGE</text><text x="1151" y="38" font-size="15" fill="#ad8ec8" class="g-kicker" text-anchor="end">TOOLKIT</text>
+<path d="M48 54H1152" stroke="#392654"/>
+<g>
+<rect x="48" y="72" width="350" height="103" rx="11" fill="#19102f" stroke="#594376"/><path d="M61 73H385" stroke="#80eefb" stroke-width="2" class="g-em"/><text x="65" y="103" fill="#80eefb" font-size="18" font-weight="700">01 / FRONTEND</text><text x="65" y="135" fill="#fcecff" font-size="22" font-weight="700">React · JavaScript</text><text x="65" y="159" fill="#bbaad5" font-size="16">HTML · CSS · Bootstrap</text>
+<rect x="425" y="72" width="350" height="103" rx="11" fill="#19102f" stroke="#594376"/><path d="M438 73H762" stroke="#b098ff" stroke-width="2" class="g-em"/><text x="442" y="103" fill="#b098ff" font-size="18" font-weight="700">02 / BACKEND</text><text x="442" y="135" fill="#fcecff" font-size="22" font-weight="700">PHP · MySQL</text><text x="442" y="159" fill="#bbaad5" font-size="16">REST APIs · Node.js · Python</text>
+<rect x="802" y="72" width="350" height="103" rx="11" fill="#19102f" stroke="#594376"/><path d="M815 73H1139" stroke="#ff83cb" stroke-width="2" class="g-em"/><text x="819" y="103" fill="#ff83cb" font-size="18" font-weight="700">03 / WORKFLOW</text><text x="819" y="135" fill="#fcecff" font-size="22" font-weight="700">Git · Linux · Docker</text><text x="819" y="159" fill="#bbaad5" font-size="16">Testing · GitHub Actions</text>
+</g>
+<path d="M48 198H1152" stroke="url(#g-glow)" stroke-width="1.5" opacity=".5"/>
+</svg>

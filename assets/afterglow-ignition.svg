@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="1200" height="206" role="img" aria-label="Build. Refine. Create. Mraiess.">
+<title>Build · Refine · Create · Mraiess</title>
+<defs>
+ <linearGradient id="ig-bg" x2="1" y2="1"><stop stop-color="#120d26"/><stop offset=".54" stop-color="#211139"/><stop offset="1" stop-color="#110b23"/></linearGradient>
+ <linearGradient id="ig-line"><stop stop-color="#7cecff" stop-opacity="0"/><stop offset=".23" stop-color="#7cecff"/><stop offset=".66" stop-color="#ff55b5"/><stop offset="1" stop-color="#ff55b5" stop-opacity="0"/></linearGradient>
+ <linearGradient id="ig-text" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff3ff"/><stop offset=".48" stop-color="#ffd0ee"/><stop offset="1" stop-color="#ff66b1"/></linearGradient>
+ <radialGradient id="ig-halo"><stop stop-color="#ff4cba" stop-opacity=".26"/><stop offset="1" stop-color="#ff4cba" stop-opacity="0"/></radialGradient>
+ <filter id="ig-glow" x="-40%" y="-90%" width="180%" height="280%"><feGaussianBlur stdDeviation="5"/></filter>
+ <pattern id="ig-scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H5" stroke="#b28beb" stroke-opacity=".045"/></pattern>
+ <clipPath id="ig-clip"><rect x="2" y="2" width="1196" height="202" rx="18"/></clipPath>
+</defs>
+<style>
+.ig-word{font-family:'DejaVu Sans',Arial,sans-serif;font-size:61px;font-weight:800;letter-spacing:7px;text-anchor:middle;transform-box:fill-box;transform-origin:center;opacity:0}
+.ig-build{animation:ig-build 11s cubic-bezier(.2,.75,.25,1) infinite;fill:#80eefb}
+.ig-refine{animation:ig-refine 11s cubic-bezier(.2,.75,.25,1) infinite;fill:#b7a2ff}
+.ig-create{animation:ig-create 11s cubic-bezier(.2,.75,.25,1) infinite;fill:#ff83cb}
+.ig-brand{opacity:1;animation:ig-brand 11s cubic-bezier(.2,.75,.25,1) infinite}
+.ig-pulse{animation:ig-pulse 11s ease-in-out infinite}
+.ig-scanline{animation:ig-scanline 11s linear infinite}
+.ig-lap{transform-origin:left;transform-box:fill-box;animation:ig-lap 11s linear infinite}
+.ig-dot1{animation:ig-dot1 11s linear infinite}.ig-dot2{animation:ig-dot2 11s linear infinite}.ig-dot3{animation:ig-dot3 11s linear infinite}.ig-dot4{animation:ig-dot4 11s linear infinite}
+@keyframes ig-build{0%{opacity:0;transform:translateY(19px) scale(.94)} 3%,17%{opacity:1;transform:none} 22%,100%{opacity:0;transform:translateY(-15px) scale(1.04)}}
+@keyframes ig-refine{0%,22%{opacity:0;transform:translateY(19px) scale(.94)} 25%,38%{opacity:1;transform:none} 43%,100%{opacity:0;transform:translateY(-15px) scale(1.04)}}
+@keyframes ig-create{0%,43%{opacity:0;transform:translateY(19px) scale(.94)} 46%,59%{opacity:1;transform:none} 64%,100%{opacity:0;transform:translateY(-15px) scale(1.04)}}
+@keyframes ig-brand{0%,64%{opacity:0;transform:translateY(12px) scale(.88)} 68%,93%{opacity:1;transform:none} 100%{opacity:0;transform:scale(1.07)}}
+@keyframes ig-pulse{0%,64%,100%{opacity:0} 70%{opacity:1} 80%{opacity:.5} 90%{opacity:1} 97%{opacity:0}}
+@keyframes ig-scanline{0%{transform:translateX(-1100px);opacity:0} 13%{opacity:.6} 21%{transform:translateX(1100px);opacity:0} 22%{transform:translateX(-1100px);opacity:0} 36%{opacity:.5} 42%{transform:translateX(1100px);opacity:0} 43%{transform:translateX(-1100px);opacity:0} 57%{opacity:.5} 64%{transform:translateX(1100px);opacity:0} 65%,100%{opacity:0}}
+@keyframes ig-lap{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ig-dot1{0%,21%{fill:#80eefb}22%,100%{fill:#45305b}}@keyframes ig-dot2{0%,21%,43%,100%{fill:#45305b}22%,42%{fill:#aa91ff}}@keyframes ig-dot3{0%,42%,65%,100%{fill:#45305b}43%,64%{fill:#ff83cb}}@keyframes ig-dot4{0%,64%{fill:#45305b}65%,100%{fill:#ffc477}}
+@media(prefers-reduced-motion:reduce){.ig-word,.ig-pulse,.ig-scanline,.ig-lap,.ig-dot1,.ig-dot2,.ig-dot3,.ig-dot4{animation:none!important}.ig-build,.ig-refine,.ig-create,.ig-scanline{opacity:0}.ig-brand{opacity:1}.ig-pulse{opacity:.7}.ig-lap{transform:scaleX(1)}}
+</style>
+<g clip-path="url(#ig-clip)">
+ <rect width="1200" height="206" fill="url(#ig-bg)"/>
+ <ellipse cx="600" cy="105" rx="487" ry="95" fill="url(#ig-halo)" class="ig-pulse"/>
+ <rect width="1200" height="206" fill="url(#ig-scan)"/>
+ <path d="M0 64H270L306 34H424 M0 151H250L292 174H432 M1200 64H930L894 34H776 M1200 151H950L908 174H768" stroke="#7b4e9a" stroke-width="1.4" fill="none" opacity=".52"/>
+ <path d="M34 89H159L178 108L159 127H34 M1166 89H1041L1022 108L1041 127H1166" fill="none" stroke="#674272" stroke-width="1.4"/>
+ <text x="44" y="34" fill="#ad8ec8" font-family="monospace" font-size="15" letter-spacing="2.5">AFTERGLOW / 01</text>
+ <text x="1156" y="34" fill="#ad8ec8" text-anchor="end" font-family="monospace" font-size="15" letter-spacing="2.5">CREATIVE SIGNAL</text>
+ <path d="M56 106H120M1080 106H1144" stroke="#80eefb" opacity=".75" stroke-width="2"/>
+ <path d="M126 106l8-5v10z M1074 106l-8-5v10z" fill="#80eefb" opacity=".8"/>
+ <g class="ig-scanline" opacity="0"><rect x="540" y="47" width="4" height="114" rx="2" fill="#80eefb"/></g>
+ <text class="ig-word ig-build" x="600" y="127">BUILD</text>
+ <text class="ig-word ig-refine" x="600" y="127">REFINE</text>
+ <text class="ig-word ig-create" x="600" y="127">CREATE</text>
+ <g class="ig-word ig-brand">
+   <text x="600" y="127" text-anchor="middle" fill="#ff51bc" filter="url(#ig-glow)" opacity=".85">MRAIESS</text>
+   <text x="600" y="127" text-anchor="middle" fill="url(#ig-text)" stroke="#ff8fd1" stroke-width=".65">MRAIESS</text>
+ </g>
+ <path class="ig-pulse" d="M360 146H840" stroke="url(#ig-line)" stroke-width="3" opacity=".5"/>
+ <g fill="#45305b"><circle class="ig-dot1" cx="558" cy="167" r="4"/><circle class="ig-dot2" cx="586" cy="167" r="4"/><circle class="ig-dot3" cx="614" cy="167" r="4"/><circle class="ig-dot4" cx="642" cy="167" r="4"/></g>
+ <path d="M47 184H1153" stroke="#392654" stroke-width="2"/>
+ <rect x="47" y="183" width="1106" height="2" rx="1" fill="url(#ig-line)" class="ig-lap"/>
+ <text x="44" y="169" fill="#755e92" font-family="monospace" font-size="12">01 / 04</text>
+ <text x="1156" y="169" fill="#755e92" font-family="monospace" font-size="12" text-anchor="end">ALWAYS IN MOTION</text>
+</g><rect x=".8" y=".8" width="1198.4" height="204.4" rx="19" fill="none" stroke="#49305c" stroke-width="1.6"/>
+</svg>
