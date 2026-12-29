@@ -59,7 +59,10 @@ def parse_calendar(html):
             raise ValueError(f"Count/level mismatch on {day}")
         result.append((date.fromisoformat(day), level, count))
     result.sort()
-    if len(result) not in (365, 366) or any(b[0]-a[0] != timedelta(days=1) for a,b in zip(result,result[1:])):
+    # GitHub aligns the rolling year to calendar weeks, so its public
+    # grid can include up to six extra days. Keep the actual counts,
+    # but reject truncated, oversized, duplicate or gapped calendars.
+    if not 365 <= len(result) <= 372 or any(b[0]-a[0] != timedelta(days=1) for a,b in zip(result,result[1:])):
         raise ValueError("Incomplete or non-contiguous contribution calendar")
     return result
 

@@ -21,6 +21,19 @@ class RefreshTests(unittest.TestCase):
         days=p.parse_calendar(fixture([0]*359+[1,2,0,1,1,0]))
         self.assertEqual(sum(d[2] for d in days),5)
         self.assertEqual(p.streaks(days),(2,2))
+    def test_week_aligned_calendar(self):
+        for length in range(365, 373):
+            with self.subTest(length=length):
+                days=p.parse_calendar(fixture([1]+[0]*(length-2)+[2]))
+                self.assertEqual(len(days),length)
+                self.assertEqual(sum(d[2] for d in days),3)
+    def test_oversized_calendar_fails(self):
+        with self.assertRaises(ValueError):
+            p.parse_calendar(fixture([0]*373))
+    def test_gapped_calendar_fails(self):
+        html=fixture([0]*367).replace('data-date="2025-01-02"','data-date="2025-01-03"',1)
+        with self.assertRaises(ValueError):
+            p.parse_calendar(html)
     def test_missing_tooltip_fails(self):
         with self.assertRaises(ValueError):
             p.parse_calendar(fixture([0]*365,missing=99))
